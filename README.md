@@ -3,7 +3,7 @@
 This repository contains solutions for Lab 4:
 - `fpl19.py`: NumPy Array Analyzer
 - `fpl20.py`: Pandas Filtering and Sorting
-- `fpl22.py`: Sales Visualization with Matplotlib and Seaborn
+- `fpl21.py`: Sales Visualization with Matplotlib and Seaborn
 
 ## Chart Information (FPL22)
 The submitted charts (`sales_line.png` and `sales_bar.png`) were generated using **Sample 1**:
